@@ -128,7 +128,7 @@ progress{display:block;width:100%;height:12px;margin-top:12px;accent-color:#1c12
 #list li.on{background:var(--soft)}
 #list input{width:100%;min-height:44px;border:0;background:none;border-radius:6px;padding:6px}
 time{font-variant-numeric:tabular-nums;font-size:14px}
-footer{background:var(--soft)}
+footer{background:var(--soft)}footer a{color:inherit;font-weight:500}footer p+p{margin-top:8px}
 </style>
 <main class="in">
 <div id="export"><button id="film" type="button" class="main">Save video with captions</button> <button id="stopfilm" type="button" hidden>Cancel</button>
@@ -139,7 +139,7 @@ footer{background:var(--soft)}
 <p id="note" role="status"></p>
 <ol id="list"></ol>
 </main>
-<footer><div class="in"><p>Your transcript and video stay in your browser. Nothing is uploaded. Changing the transcript or options cuts the captions again and replaces your line edits.</p></div></footer>
+<footer><div class="in"><p>Your transcript and video stay in your browser. Nothing is uploaded. Changing the transcript or options cuts the captions again and replaces your line edits.</p><p><a href="https://github.com/yashmalhotra929-stack/caption-cutter">Free and open source: see the code</a></p></div></footer>
 <script src="captions.js?v=0.8.2"></script>
 <script src="speech.js?v=0.8.2"></script>
 <script src="scene.js?v=0.8.2"></script>
